@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pizza Perfection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">🍕 Pizza<span>Perfection</span></div>
+    <nav class="navbar">
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="cta-btn">Order Now</a>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Wood-Fired Perfection, Delivered Hot & Fresh.</h1>
+      <p>Authentic Italian pizza made with love, passion, and the finest ingredients.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn-primary">🍕 Order Now</a>
+        <a href="#" class="btn-secondary">View Menu</a>
+      </div>
+    </div>
+  </section>
+  <section class="signature-pizzas">
+  <div class="container">
+    <h2 class="section-title">Our Signature Pizzas</h2>
+    <p class="section-subtitle">Crafted with love, baked to perfection.</p>
+
+    <div class="pizza-grid">
+      <div class="pizza-card">
+        <img src="https://images.unsplash.com/photo-1601924579760-c1e8e6a4eac1?auto=format&fit=crop&w=800&q=80" alt="The Inferno Pizza">
+        <h3>The Inferno</h3>
+        <p>Spicy pepperoni, jalapeños, and our fiery tomato sauce — a real heat lover’s dream.</p>
+      </div>
+
+      <div class="pizza-card">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80" alt="Truffle Lover Pizza">
+        <h3>Truffle Lover</h3>
+        <p>Rich white sauce, mushrooms, and a drizzle of truffle oil for an indulgent bite.</p>
+      </div>
+
+      <div class="pizza-card">
+        <img src="https://images.unsplash.com/photo-1601924479783-009d3e9e76e1?auto=format&fit=crop&w=800&q=80" alt="Margherita Classica">
+        <h3>Margherita Classica</h3>
+        <p>Simple. Authentic. Perfectly balanced mozzarella, basil, and San Marzano tomatoes.</p>
+      </div>
+
+      <div class="pizza-card">
+        <img src="https://images.unsplash.com/photo-1603079842519-e3f08e27c885?auto=format&fit=crop&w=800&q=80" alt="Build Your Own">
+        <h3>Build Your Own</h3>
+        <p>Pick your crust, sauce, and toppings — create your own pizza masterpiece.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="about-container">
+    <div class="about-image">
+      <img src="https://images.unsplash.com/photo-1601924928384-7033e7a3f3df?auto=format&fit=crop&w=1600&q=80" alt="Chef tossing pizza dough">
+    </div>
+
+    <div class="about-content">
+      <h2>About Us</h2>
+      <h3>From Naples to Your Neighborhood</h3>
+      <p>
+        At <span>Pizza Perfection</span>, we’ve been crafting authentic, wood-fired pizzas 
+        since 1989. Our recipe is simple: locally sourced ingredients, slow-fermented dough, 
+        and a passion for Italian tradition.  
+      </p>
+      <p>
+        Each pizza that leaves our oven carries a piece of our story — one that started 
+        with a family recipe and grew into a community favorite. Whether you dine in or 
+        order out, we promise every bite will make you say, <em>“Mamma mia!”</em>
+      </p>
+      <a href="#" class="about-btn">Meet Our Team 🍅</a>
+    </div>
+  </div>
+</section>
+<section class="menu-preview">
+  <div class="menu-container">
+    <h2 class="section-title">Our Menu</h2>
+    <p class="section-subtitle">Explore our signature pizzas, pastas, and more!</p>
+
+    <!-- Filter Buttons -->
+    <div class="menu-filters">
+      <button class="filter-btn active" data-category="all">All</button>
+      <button class="filter-btn" data-category="pizza">Pizza</button>
+      <button class="filter-btn" data-category="pasta">Pasta</button>
+      <button class="filter-btn" data-category="dessert">Dessert</button>
+      <button class="filter-btn" data-category="drinks">Drinks</button>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="menu-grid">
+      <div class="menu-item" data-category="pizza">
+        <img src="https://images.unsplash.com/photo-1601924579760-c1e8e6a4eac1?auto=format&fit=crop&w=800&q=80" alt="Inferno Pizza">
+        <h3>The Inferno</h3>
+        <p>Spicy pepperoni, jalapeños, and fiery tomato sauce.</p>
+        <span class="price">$14.99</span>
+      </div>
+
+      <div class="menu-item" data-category="pizza">
+        <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80" alt="Truffle Lover">
+        <h3>Truffle Lover</h3>
+        <p>White sauce, mushrooms, and aromatic truffle oil.</p>
+        <span class="price">$16.99</span>
+      </div>
+
+      <div class="menu-item" data-category="pasta">
+        <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=800&q=80" alt="Carbonara Pasta">
+        <h3>Spaghetti Carbonara</h3>
+        <p>Creamy sauce with pancetta, parmesan, and egg yolk.</p>
+        <span class="price">$13.99</span>
+      </div>
+
+      <div class="menu-item" data-category="dessert">
+        <img src="https://images.unsplash.com/photo-1608219959305-4b2b6e2bbdf6?auto=format&fit=crop&w=800&q=80" alt="Tiramisu">
+        <h3>Tiramisu</h3>
+        <p>Classic Italian dessert layered with espresso and mascarpone.</p>
+        <span class="price">$7.50</span>
+      </div>
+
+      <div class="menu-item" data-category="drinks">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Lemonade">
+        <h3>Fresh Lemonade</h3>
+        <p>Refreshing homemade lemonade with mint.</p>
+        <span class="price">$3.99</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+</body>
+</html>
